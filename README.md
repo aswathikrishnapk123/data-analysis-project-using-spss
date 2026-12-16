@@ -1,4 +1,23 @@
 # data-analysis-project-using-spss
+
+
+Your task is to analyse the data in relation to the research questions described below. Use SPSS to conduct the
+required analyses and write an analysis report addressing each question.
+
+For each research question or statement, follow the guidance provided in the relevant instruction paragraph and
+answer the questions in the order presented.
+
+For Task 1, you should also include your own summary table presenting the relevant results.
+
+Throughout your report, fully explain the analyses you have conducted and the results obtained, providing
+sufficient information for a reader to understand your findings without access to the original dataset.
+Remember to assign the variables with the correct datatype (‘Measure’ in SPSS) before conducting your analysis.
+
+Do not assume that the default measurement level assigned by SPSS is correct; check and amend the
+measurement level where necessary
+
+
+
 The dataset for this assignment relates to coronary artery disease. You are not required to read any additional
 medical literature or compare your findings with results from published studies. No references are required.
 Some of the data have been modified and/or simulated for the purposes of this assignment. Therefore, the
